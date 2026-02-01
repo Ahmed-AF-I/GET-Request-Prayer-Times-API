@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مواقيت الصلاة - الرياض</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style/style.css">
+    <script type="module" src="../dist/index.js"></script>
+    <script type="importmap">
+        {
+          "imports": {
+            "axios": "https://cdn.jsdelivr.net/npm/axios@1.6.7/+esm"
+          }
+        }
+        </script>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1 id="city-name">الرياض</h1>
+            <div class="date">الجمعة - 23 سبتمبر 2022</div>
+        </header>
+
+        <main class="cards-grid">
+            <div class="card">
+                <span class="label">الفجر</span>
+                <div class="time">04:26</div>
+            </div>
+
+            <div class="card">
+                <span class="label">الشروق</span>
+                <div class="time">05:42</div>
+            </div>
+
+            <div class="card">
+                <span class="label">الظهر</span>
+                <div class="time">11:46</div>
+            </div>
+
+            <div class="card">
+                <span class="label">العصر</span>
+                <div class="time">15:12</div>
+            </div>
+
+            <div class="card">
+                <span class="label">المغرب</span>
+                <div class="time">17:49</div>
+            </div>
+            
+            <div class="card">
+                <span class="label">العشاء</span>
+                <div class="time">19:19</div>
+            </div>
+        </main>
+
+        <footer>
+            <select class="city-selector">
+                <option value="Riyadh">الرياض</option>
+                <option value="Makkah">مكة المكرمة</option>
+                <option value="Dammam">الدمام</option>
+            </select>
+        </footer>
+    </div>
+</body>
+</html>
